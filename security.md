@@ -199,4 +199,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*RimWorld · Updated 2026-12-10 · Shared under the MIT License*
+*RimWorld · Updated 2026-12-11 · Shared under the MIT License*
